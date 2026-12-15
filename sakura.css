@@ -268,3 +268,15 @@ textarea, select, input[type="text"] {
     background: var(--pink);
     color: var(--dark);
 }
+
+/* Sakura logo replacement */
+/* Artwork: Twitter Twemoji, CC BY 4.0 */
+
+img[src$="logo-full-2.png"],
+.navbar-header > a > img {
+    content: url("https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f338.png") !important;
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: contain;
+    filter: none !important;
+}
