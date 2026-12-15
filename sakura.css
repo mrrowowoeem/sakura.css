@@ -25,11 +25,11 @@ body {
 
 /* Custom cherry blossom cursor */
 body, .container.main {
-    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-128.webp") 0 0, auto;
+    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, auto;
 }
 
 a, button, .btn, input[type="submit"] {
-    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-128.webp") 0 0, pointer !important;
+    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, pointer !important;
 }
 
 input[type="text"], textarea {
