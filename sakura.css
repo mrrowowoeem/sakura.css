@@ -1,7 +1,6 @@
 
-/* ─── SAKURA GARDEN ─── */
+/* ───── SAKURA GARDEN ───── */
 
-/* Colors */
 :root {
     --pink: #EAB5C5;
     --rose: #C9829A;
@@ -9,6 +8,31 @@
     --cream: #FFF8F5;
     --petal: #FCE4EC;
     --text: #80616B;
+}
+
+/* Small cherry blossom cursor */
+body, body * {
+    cursor: url("https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f338.png") 16 16, auto;
+}
+
+body, a, button, .btn,
+input[type="submit"] {
+    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, auto !important;
+}
+
+input[type="text"], textarea {
+    cursor: text !important;
+}
+
+/* Sakura logo */
+/* Twemoji artwork - CC BY 4.0 */
+img[src$="logo-full-2.png"],
+.navbar-header > a > img {
+    content: url("https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f338.png") !important;
+    width: 85px !important;
+    height: 85px !important;
+    object-fit: contain;
+    filter: none !important;
 }
 
 /* Background */
@@ -23,24 +47,11 @@ body {
     font-family: Georgia, serif;
 }
 
-/* Custom cherry blossom cursor */
-body, .container.main {
-    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, auto;
-}
-
-a, button, .btn, input[type="submit"] {
-    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, pointer !important;
-}
-
-input[type="text"], textarea {
-    cursor: text !important;
-}
-
 /* Main page */
 .container.main {
     background: var(--cream) !important;
     border: 4px double var(--rose);
-    border-radius: 20px;
+    border-radius: 18px;
     box-shadow: 0 5px 25px #80616B30;
 }
 
@@ -49,13 +60,14 @@ input[type="text"], textarea {
     color: var(--text);
 }
 
-/* Navigation */
+/* Top bar */
 .topbar {
     background: var(--dark) !important;
     color: var(--cream);
     border: none;
 }
 
+/* Navigation */
 .navbar {
     background: linear-gradient(
         90deg, #B96D88, #C9829A, #B96D88
@@ -82,7 +94,7 @@ a:hover {
     text-decoration: none;
 }
 
-/* Titles */
+/* Headings */
 h1, h2, h3, h4 {
     color: var(--dark);
     font-family: Georgia, serif;
@@ -175,7 +187,7 @@ h1::before, h1::after {
     border-radius: 20px;
 }
 
-/* Text boxes */
+/* Text fields */
 textarea, select, input[type="text"] {
     background: var(--cream);
     color: var(--text);
@@ -189,18 +201,18 @@ textarea, select, input[type="text"] {
     border-radius: 8px;
 }
 
-/* Compact sakura bio */
+/* Compact bio */
 .sakura-bio {
-    max-width: 350px;
+    max-width: 350px !important;
     height: auto !important;
     min-height: 0 !important;
-    margin: 15px auto;
-    padding: 18px 12px;
+    margin: 15px auto !important;
+    padding: 15px !important;
     background: linear-gradient(
         145deg, #FFF8F5, #FCE4EC
     );
     border: 4px double var(--rose);
-    border-radius: 22px;
+    border-radius: 18px;
     text-align: center;
     color: var(--text);
     line-height: 1.5 !important;
@@ -223,33 +235,38 @@ textarea, select, input[type="text"] {
     margin: 0 0 6px;
 }
 
+/* Tiny animated flower */
 .sakura-flower {
-    width: 25px;
+    width: 25px !important;
     height: auto;
     vertical-align: middle;
     border: none !important;
     background: transparent !important;
+    box-shadow: none !important;
 }
 
+/* Bio divider */
 .sakura-divider {
     color: var(--rose);
     font-size: 14px;
     margin: 6px 0;
 }
 
+/* Borderless blossom GIF */
 .sakura-gif {
     display: block;
-    width: 165px;
+    width: 165px !important;
     max-width: 100%;
     height: auto;
-    margin: 5px auto 0;
+    margin: 5px auto 0 !important;
     border: none !important;
     box-shadow: none !important;
     background: transparent !important;
     padding: 0 !important;
+    mix-blend-mode: multiply;
 }
 
-/* Scrollbar */
+/* Scrollbars */
 ::-webkit-scrollbar {
     width: 9px;
 }
@@ -264,19 +281,8 @@ textarea, select, input[type="text"] {
     border: 2px solid var(--petal);
 }
 
+/* Highlighted text */
 ::selection {
     background: var(--pink);
     color: var(--dark);
-}
-
-/* Sakura logo replacement */
-/* Artwork: Twitter Twemoji, CC BY 4.0 */
-
-img[src$="logo-full-2.png"],
-.navbar-header > a > img {
-    content: url("https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f338.png") !important;
-    width: 90px !important;
-    height: 90px !important;
-    object-fit: contain;
-    filter: none !important;
 }
