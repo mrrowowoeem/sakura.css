@@ -302,3 +302,16 @@ textarea, select, input[type="text"] {
     background: var(--pink);
     color: var(--dark);
 }
+
+/* Small pink arrow cursor */
+html, body, body * {
+    cursor: url("https://cdn.cursors-4u.net/previews/tiny-pink-pointer-d2c17952-32.webp") 0 0, auto !important;
+}
+
+a, a *, button, .btn, input[type="submit"] {
+    cursor: url("https://cdn.cursors-4u.net/previews/tiny-pink-pointer-d2c17952-32.webp") 0 0, pointer !important;
+}
+
+textarea, input[type="text"] {
+    cursor: text !important;
+}
