@@ -10,19 +10,21 @@
     --text: #80616B;
 }
 
-/* NORMAL-SIZED CURSOR */
+
+/* SMALL PINK ARROW CURSOR */
 
 html, body, body * {
-    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, auto !important;
+    cursor: url("https://cdn.cursors-4u.net/previews/tiny-pink-pointer-d2c17952-32.webp") 0 0, auto !important;
 }
 
-a, button, .btn, input[type="submit"] {
-    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-32.webp") 0 0, pointer !important;
+a, a *, button, .btn, input[type="submit"] {
+    cursor: url("https://cdn.cursors-4u.net/previews/tiny-pink-pointer-d2c17952-32.webp") 0 0, pointer !important;
 }
 
 textarea, input[type="text"] {
     cursor: text !important;
 }
+
 
 /* SAKURA LOGO */
 /* Artwork: Twitter Twemoji, CC BY 4.0 */
