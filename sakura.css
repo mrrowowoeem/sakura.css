@@ -1,0 +1,270 @@
+
+/* ─── SAKURA GARDEN ─── */
+
+/* Colors */
+:root {
+    --pink: #EAB5C5;
+    --rose: #C9829A;
+    --dark: #9C526D;
+    --cream: #FFF8F5;
+    --petal: #FCE4EC;
+    --text: #80616B;
+}
+
+/* Background */
+body {
+    background-color: var(--pink) !important;
+    background-image:
+        radial-gradient(#FFF8F5 2px, transparent 2px),
+        radial-gradient(#FFF8F5 2px, transparent 2px) !important;
+    background-size: 35px 35px !important;
+    background-position: 0 0, 17px 17px !important;
+    color: var(--text);
+    font-family: Georgia, serif;
+}
+
+/* Custom cherry blossom cursor */
+body, .container.main {
+    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-128.webp") 0 0, auto;
+}
+
+a, button, .btn, input[type="submit"] {
+    cursor: url("https://cdn.cursors-4u.net/previews/cherry-blossom-b8f658eb-128.webp") 0 0, pointer !important;
+}
+
+input[type="text"], textarea {
+    cursor: text !important;
+}
+
+/* Main page */
+.container.main {
+    background: var(--cream) !important;
+    border: 4px double var(--rose);
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #80616B30;
+}
+
+.col-md-9, .sidebar {
+    background: var(--cream);
+    color: var(--text);
+}
+
+/* Navigation */
+.topbar {
+    background: var(--dark) !important;
+    color: var(--cream);
+    border: none;
+}
+
+.navbar {
+    background: linear-gradient(
+        90deg, #B96D88, #C9829A, #B96D88
+    ) !important;
+    border: none;
+    border-radius: 10px;
+}
+
+.navbar a, .topbar a {
+    color: var(--cream) !important;
+}
+
+.navbar li a:hover {
+    background: var(--dark) !important;
+}
+
+/* Links */
+a {
+    color: var(--dark);
+}
+
+a:hover {
+    color: var(--rose);
+    text-decoration: none;
+}
+
+/* Titles */
+h1, h2, h3, h4 {
+    color: var(--dark);
+    font-family: Georgia, serif;
+    letter-spacing: 2px;
+}
+
+h1 {
+    text-align: center;
+    font-weight: normal;
+}
+
+h1::before, h1::after {
+    content: " ❀ ";
+    color: var(--rose);
+}
+
+/* Sidebar and cave boxes */
+.panel, .cave-grid, .mound-grid {
+    background: var(--petal) !important;
+    border: 3px double var(--rose) !important;
+    border-radius: 12px;
+    box-shadow: none !important;
+}
+
+.cave-grid, .mound-grid {
+    transition: 0.2s ease;
+}
+
+.cave-grid:hover, .mound-grid:hover {
+    background: var(--cream) !important;
+    box-shadow: 0 3px 10px #C9829A40 !important;
+}
+
+/* Tables */
+.table {
+    background: var(--cream);
+    border: 1px solid var(--pink);
+    border-radius: 10px;
+}
+
+.table .top, .table .bottom, .table th {
+    background: var(--dark) !important;
+    color: var(--cream) !important;
+    letter-spacing: 1px;
+}
+
+.table .top a, .table .bottom a {
+    color: var(--cream) !important;
+}
+
+.table .left {
+    background: var(--petal);
+    color: var(--text);
+}
+
+.table .right {
+    background: var(--cream);
+    color: var(--text);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background: #F9E6EB;
+}
+
+/* Buttons */
+.btn, input[type="submit"], input[type="button"] {
+    background: var(--dark) !important;
+    color: var(--cream) !important;
+    border: none !important;
+    border-radius: 8px;
+    text-shadow: none;
+    transition: 0.2s ease;
+}
+
+.btn:hover, input[type="submit"]:hover {
+    background: var(--text) !important;
+}
+
+/* Progress bars */
+.progress {
+    background: var(--petal) !important;
+    border: 1px solid var(--pink);
+    border-radius: 20px;
+}
+
+.progress-bar {
+    background: linear-gradient(
+        90deg, #B96D88, #EAB5C5
+    ) !important;
+    border-radius: 20px;
+}
+
+/* Text boxes */
+textarea, select, input[type="text"] {
+    background: var(--cream);
+    color: var(--text);
+    border: 1px solid var(--pink);
+    border-radius: 6px;
+}
+
+.breadcrumb, .alert {
+    background: var(--petal);
+    color: var(--text);
+    border-radius: 8px;
+}
+
+/* Compact sakura bio */
+.sakura-bio {
+    max-width: 350px;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 15px auto;
+    padding: 18px 12px;
+    background: linear-gradient(
+        145deg, #FFF8F5, #FCE4EC
+    );
+    border: 4px double var(--rose);
+    border-radius: 22px;
+    text-align: center;
+    color: var(--text);
+    line-height: 1.5 !important;
+    white-space: normal !important;
+}
+
+.sakura-bio br {
+    display: none !important;
+}
+
+.sakura-bio p {
+    margin: 5px 0 !important;
+    padding: 0 !important;
+}
+
+.sakura-name {
+    color: var(--dark);
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin: 0 0 6px;
+}
+
+.sakura-flower {
+    width: 25px;
+    height: auto;
+    vertical-align: middle;
+    border: none !important;
+    background: transparent !important;
+}
+
+.sakura-divider {
+    color: var(--rose);
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.sakura-gif {
+    display: block;
+    width: 165px;
+    max-width: 100%;
+    height: auto;
+    margin: 5px auto 0;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--petal);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--rose);
+    border-radius: 20px;
+    border: 2px solid var(--petal);
+}
+
+::selection {
+    background: var(--pink);
+    color: var(--dark);
+}
